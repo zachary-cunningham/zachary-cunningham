@@ -1,3 +1,3 @@
-## Hi there 👋
+## Greetings
 
-Visit [my portfolio site](https://zachary-cunningham.github.io) for all the details.
+Visit [my website](https://zacharybc.com) for my centralised profile and portfolio.
